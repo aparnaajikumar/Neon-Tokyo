@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON TOKYO | Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <nav class="navbar">
+        <a href="#" class="logo">NEON<span>TOKYO.</span></a>
+
+        <div class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#games">GAMES</a>
+            <a href="#missions">MISSIONS</a>
+        </div>
+
+        <div class="player">
+            <span class="online-dot"></span>
+            PLAYER 001
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="eyebrow">✦ WELCOME TO THE FUTURE</p>
+
+                <h1>
+                    ENTER THE<br>
+                    <span>UNKNOWN.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover new worlds. Challenge your limits.
+                    Your next adventure begins here.
+                </p>
+
+                <a href="#games" class="main-btn">
+                    EXPLORE GAMES ↗
+                </a>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>24</h3>
+                        <p>PLAYER LEVEL</p>
+                    </div>
+
+                    <div>
+                        <h3>8,450</h3>
+                        <p>TOTAL XP</p>
+                    </div>
+
+                    <div>
+                        <h3>12</h3>
+                        <p>GAMES PLAYED</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="art-circle"></div>
+                <div class="art-text">
+                    <span>東京</span>
+                    <p>TOKYO AFTER DARK</p>
+                </div>
+                <div class="floating-star">✦</div>
+            </div>
+
+        </section>
+
+        <section class="games-section" id="games">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR NEXT ADVENTURE</p>
+                    <h2>Explore Worlds<span>.</span></h2>
+                </div>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="⌕ Search games..."
+                >
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-category="all">ALL</button>
+                <button class="filter" data-category="action">ACTION</button>
+                <button class="filter" data-category="adventure">ADVENTURE</button>
+                <button class="filter" data-category="arcade">ARCADE</button>
+            </div>
+
+            <div class="game-grid">
+
+                <article class="game-card" data-category="action">
+                    <div class="game-art art-one">
+                        <span class="game-symbol">⚔</span>
+                        <span class="game-tag">POPULAR</span>
+                    </div>
+                    <div class="game-info">
+                        <div>
+                            <h3>Shadow Reign</h3>
+                            <p>ACTION · FANTASY</p>
+                        </div>
+                        <button class="favorite">♡</button>
+                    </div>
+                    <button class="play-btn" data-game="Shadow Reign">
+                        PLAY NOW ↗
+                    </button>
+                </article>
+
+                <article class="game-card" data-category="adventure">
+                    <div class="game-art art-two">
+                        <span class="game-symbol">🌸</span>
+                        <span class="game-tag">NEW WORLD</span>
+                    </div>
+                    <div class="game-info">
+                        <div>
+                            <h3>Sakura Dreams</h3>
+                            <p>ADVENTURE · STORY</p>
+                        </div>
+                        <button class="favorite">♡</button>
+                    </div>
+                    <button class="play-btn" data-game="Sakura Dreams">
+                        PLAY NOW ↗
+                    </button>
+                </article>
+
+                <article class="game-card" data-category="arcade">
+                    <div class="game-art art-three">
+                        <span class="game-symbol">👾</span>
+                        <span class="game-tag">ARCADE</span>
+                    </div>
+                    <div class="game-info">
+                        <div>
+                            <h3>Cyber Rush</h3>
+                            <p>ARCADE · SPEED</p>
+                        </div>
+                        <button class="favorite">♡</button>
+                    </div>
+                    <button class="play-btn" data-game="Cyber Rush">
+                        PLAY NOW ↗
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="mission" id="missions">
+            <div>
+                <p class="eyebrow">DAILY CHALLENGE</p>
+                <h2>Today's Mission <span>✦</span></h2>
+                <p>Complete your first challenge and earn XP.</p>
+            </div>
+
+            <div class="mission-right">
+                <div class="xp">+500 XP</div>
+                <button id="claim">CLAIM REWARD</button>
+            </div>
+        </section>
+
+        <footer>
+            <p>NEON TOKYO © 2026</p>
+            <p>MADE FOR THE LOVE OF GAMING ♡</p>
+        </footer>
+
+    </main>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
